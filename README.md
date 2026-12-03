@@ -1,174 +1,204 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/nadakudhiti8srujana/nadakudhiti8srujana/main/Cozy%20Moonlit%20Coding%20Nook%20Animation.gif" width="100%" alt="Cozy Moonlit Coding Nook Animation">
+<img src="https://raw.githubusercontent.com/nadakudhiti8srujana/nadakudhiti8srujana/main/Cozy%20Moonlit%20Coding%20Nook%20Animation.gif" width="100%" alt="Cozy Moonlit Coding Nook"/>
 
-<br>
+<br/>
 
-# Srujana Nadakudhiti
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=ECA4C5&center=true&vCenter=true&width=650&lines=Srujana+Nadakudhiti;AI+Engineer;Aspiring+Data+Scientist;Machine+Learning+Enthusiast" alt="Animated Name"/>
 
-**Aspiring Data Scientist | AI & ML Enthusiast**
+<p>
+  <img src="https://img.shields.io/badge/Artificial%20Intelligence-211D29?style=flat-square&logo=openai&logoColor=C9B8F0"/>
+  <img src="https://img.shields.io/badge/Machine%20Learning-211D29?style=flat-square&logo=scikitlearn&logoColor=ECA4C5"/>
+  <img src="https://img.shields.io/badge/Data%20Science-211D29?style=flat-square&logo=databricks&logoColor=A78BFA"/>
+</p>
 
-`Building with data` · `Thinking in algorithms` · `Learning AI`
-
-**Not just writing code. Figuring out what it can become.**
-
-[LinkedIn](https://www.linkedin.com/in/srujananadakudhiti) · [GitHub](https://github.com/nadakudhiti8srujana)
+*Curiosity drives the questions. Code builds the answers.*
 
 </div>
 
 ---
 
-### 01 / A Little About Me
+## About Me
 
-Hey, welcome to my corner of GitHub.
+Hello! I'm **Srujana Nadakudhiti**, a Computer Science undergraduate specializing in Artificial Intelligence and Machine Learning.
 
-I'm a final-year CSE student specialising in AI & ML, slowly turning curiosity into code and ideas into working projects.
+I'm interested in building intelligent systems, exploring machine learning research, and transforming data into meaningful solutions.
 
-I like asking questions such as:
-
-- Can data tell a story we haven't noticed yet?
-- Can a model make a complicated problem easier?
-- Can we build something genuinely useful with AI?
-
-Most of my interests live around **Data Science, Machine Learning, and Applied AI**.
-
-Currently in my *learn → experiment → build → break → rebuild* era.
-
-**Right now:** Exploring statistical learning, model evaluation, predictive analytics, and intelligent systems.
-
-**Someday:** Building data-driven products that solve problems beyond a demo screen.
+- Currently exploring AI Engineering and Machine Learning.
+- Interested in Data Science, Model Evaluation, and Generative AI.
+- Working on AI-driven projects and practical implementations.
+- Always learning, experimenting, and building.
 
 ---
 
-### 02 / The Academic Side
+## Professional Experience
 
-**B.Tech · Computer Science & Engineering (AI & ML)**
+### AI Engineer Intern — OSCOWL
 
-Anurag Engineering College, Kodad, Telangana  
-JNTUH · Expected Graduation: 2027
+*AI Engineering | Research & Implementation*
 
-| Academic Details | Information |
-|---|---|
-| Academic Score | **8.77 / 10 CGPA** |
-| Current Stage | Final Year |
-| Specialisation | Artificial Intelligence & Machine Learning |
-| Interested In | Data Science |
+- Exploring the Wiola13M model and its implementation workflow.
+- Learning model architecture, research methodology, and evaluation concepts.
+- Exploring tools and workflows involving Ollama, Docker, and Tara.
 
----
+### Data Science Intern — Inspireleap
 
-### 03 / Things In My Toolbox
+*March 2026 – May 2026 | Remote*
 
-**Languages & Web**
-
-![Python](https://img.shields.io/badge/Python-211D29?style=flat-square&logo=python&logoColor=ECA4C5)
-![C++](https://img.shields.io/badge/C++-211D29?style=flat-square&logo=cplusplus&logoColor=A78BFA)
-![JavaScript](https://img.shields.io/badge/JavaScript-211D29?style=flat-square&logo=javascript&logoColor=ECA4C5)
-![Dart](https://img.shields.io/badge/Dart-211D29?style=flat-square&logo=dart&logoColor=C9B8F0)
-![HTML5](https://img.shields.io/badge/HTML5-211D29?style=flat-square&logo=html5&logoColor=ECA4C5)
-![CSS3](https://img.shields.io/badge/CSS3-211D29?style=flat-square&logo=css3&logoColor=A78BFA)
-
-**Data & Machine Learning**
-
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-211D29?style=flat-square&logo=scikitlearn&logoColor=ECA4C5)
-![NumPy](https://img.shields.io/badge/NumPy-211D29?style=flat-square&logo=numpy&logoColor=C9B8F0)
-![Pandas](https://img.shields.io/badge/Pandas-211D29?style=flat-square&logo=pandas&logoColor=A78BFA)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-211D29?style=flat-square&logo=scikitlearn&logoColor=ECA4C5)
-![Data Analysis](https://img.shields.io/badge/Data_Analysis-211D29?style=flat-square&logo=databricks&logoColor=C9B8F0)
-
-**Tools & Environment**
-
-![Git](https://img.shields.io/badge/Git-211D29?style=flat-square&logo=git&logoColor=ECA4C5)
-![GitHub](https://img.shields.io/badge/GitHub-211D29?style=flat-square&logo=github&logoColor=C9B8F0)
-![VS Code](https://img.shields.io/badge/VS_Code-211D29?style=flat-square&logo=visualstudiocode&logoColor=A78BFA)
-![Jupyter](https://img.shields.io/badge/Jupyter-211D29?style=flat-square&logo=jupyter&logoColor=ECA4C5)
-![SQL](https://img.shields.io/badge/SQL-211D29?style=flat-square&logo=mysql&logoColor=C9B8F0)
+- Developed a Diabetes Risk Prediction machine learning model.
+- Built a Handwritten Digit Recognition model.
+- Worked with data preprocessing and machine learning workflows.
 
 ---
 
-### 04 / Things I've Been Building
+## Tech Stack
 
-*Ideas are nice. Making them work is better.*
+### Programming Languages
 
-**01 — WealthGuard AI**
+<p>
+  <img src="https://skillicons.dev/icons?i=python,js,dart,html,css&theme=dark"/>
+</p>
 
-`FINANCIAL INTELLIGENCE`
+### AI, Machine Learning & Data Science
 
-An intelligent financial analysis system that explores bank statement processing, spending patterns, and personalised tax-saving recommendations.
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark"/>
+</p>
 
-`Python` `Pandas` `AI APIs` `Data Analysis`
+<p>
+  <img src="https://img.shields.io/badge/NumPy-211D29?style=flat-square&logo=numpy&logoColor=A78BFA"/>
+  <img src="https://img.shields.io/badge/Pandas-211D29?style=flat-square&logo=pandas&logoColor=ECA4C5"/>
+  <img src="https://img.shields.io/badge/Model%20Evaluation-211D29?style=flat-square&logo=checkmarx&logoColor=C9B8F0"/>
+  <img src="https://img.shields.io/badge/Data%20Preprocessing-211D29?style=flat-square&logo=databricks&logoColor=A78BFA"/>
+</p>
 
----
+### Tools & Technologies
 
-**02 — E-Commerce AI Agent**
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,mysql,docker&theme=dark"/>
+</p>
 
-`SMARTER PRODUCT DISCOVERY`
-
-A shopping assistant that retrieves product information and provides personalised recommendations using external product data.
-
-`Python` `RapidAPI` `REST APIs`
-
----
-
-**03 — Multi-Tenant Enterprise AI Chatbot**
-
-`CONVERSATIONAL AI`
-
-A multi-tenant chatbot platform exploring secure workspaces, document understanding, voice assistance, administrative analytics, and offline search.
-
-`Python` `JavaScript` `SQL` `RAG`
-
----
-
-**04 — Insider Threat Predictor**
-
-`ML × CYBERSECURITY`
-
-A machine learning project exploring unusual user behaviour, anomaly detection, and security alerts.
-
-`Python` `Tkinter` `Machine Learning`
+<p>
+  <img src="https://img.shields.io/badge/Jupyter-211D29?style=flat-square&logo=jupyter&logoColor=ECA4C5"/>
+  <img src="https://img.shields.io/badge/Ollama-211D29?style=flat-square&logo=ollama&logoColor=C9B8F0"/>
+</p>
 
 ---
 
-### 05 / Currently Curious About
+## Featured Projects
 
-- Predictive Modelling and Model Evaluation
-- Statistical Learning and Probability
-- Data Exploration and Knowledge Discovery
-- Retrieval-Augmented Generation
-- Applied AI and Intelligent Automation
-- Building Useful Things with Machine Learning
+### 01. WealthGuard AI — Tax Optimization System
+
+An AI-powered financial analysis concept designed to process bank statements, understand spending patterns, and provide tax-saving insights.
+
+`Python` `Pandas` `Data Analysis` `AI`
+
+### 02. E-Commerce AI Agent
+
+An intelligent shopping assistant concept that retrieves product information through APIs and helps users explore product recommendations.
+
+`Python` `REST APIs` `RapidAPI`
+
+### 03. Multi-Tenant Enterprise AI Chatbot
+
+A document-based AI assistant concept with tenant-specific workspaces, document understanding, voice assistance, and administrative analytics.
+
+`Python` `Flask` `HTML` `CSS` `JavaScript` `SQL`
+
+### 04. SmartInterior
+
+An AI-based interior design system concept for personalized room redesign using computer vision and image-generation workflows.
+
+`React` `Flask` `PyTorch` `Computer Vision`
 
 ---
 
-### 06 / Little Wins Along The Way
+## Problem Solving
 
-**NPTEL · Human-Computer Interaction — IIIT Delhi**
+I believe problem-solving is the foundation of becoming a better engineer.
 
-`93%`
-
-**SummerSaaS**
-
-`Shortlisted · Round 2`
+- Practicing Python programming.
+- Strengthening Data Structures and Algorithms.
+- Improving logical thinking and analytical skills.
+- Exploring SQL and data-related problems.
 
 ---
 
-### 07 / The GitHub Corner
+## Education
+
+**B.Tech — Computer Science and Engineering (AI & ML)**
+
+Anurag Engineering College, Kodad  
+Jawaharlal Nehru Technological University Hyderabad
+
+- Expected Graduation: 2027
+- CGPA: 8.77 / 10
+
+---
+
+## Certifications & Achievements
+
+- **Human-Computer Interaction** — NPTEL, IIIT Delhi | 93%
+- **Generative AI Workshop** — IIT Hyderabad
+- **SummerSaaS Hackathon** — Shortlisted for the Second Round
+
+---
+
+## Contribution Arcade
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=nadakudhiti8srujana&show_icons=true&hide_border=true&bg_color=211D29&title_color=ECA4C5&text_color=DDD7E8&icon_color=A78BFA" width="49%" alt="GitHub Statistics">
+*Every contribution is another level unlocked.*
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nadakudhiti8srujana&layout=compact&hide_border=true&bg_color=211D29&title_color=ECA4C5&text_color=DDD7E8" width="40%" alt="Most Used Languages">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nadakudhiti8srujana/nadakudhiti8srujana/output/galaga-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nadakudhiti8srujana/nadakudhiti8srujana/output/galaga-contribution-graph.svg">
+  <img src="https://raw.githubusercontent.com/nadakudhiti8srujana/nadakudhiti8srujana/output/galaga-contribution-graph.svg" width="100%" alt="Galaga Contribution Arcade"/>
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nadakudhiti8srujana/nadakudhiti8srujana/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nadakudhiti8srujana/nadakudhiti8srujana/output/pacman-contribution-graph.svg">
+  <img src="https://raw.githubusercontent.com/nadakudhiti8srujana/nadakudhiti8srujana/output/pacman-contribution-graph.svg" width="100%" alt="Pac-Man Contribution Arcade"/>
+</picture>
 
 </div>
 
 ---
 
+## GitHub Statistics
+
 <div align="center">
 
-**A curious mind, a quiet workspace, and one more problem to solve.**
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=nadakudhiti8srujana&show_icons=true&hide_border=true&bg_color=211D29&title_color=ECA4C5&icon_color=A78BFA&text_color=DDD7E8&rank_icon=github"/>
 
-`Stay Curious` · `Keep Building` · `Make It Meaningful`
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nadakudhiti8srujana&layout=compact&hide_border=true&bg_color=211D29&title_color=ECA4C5&text_color=DDD7E8"/>
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=nadakudhiti8srujana&hide_border=true&background=211D29&ring=ECA4C5&fire=A78BFA&currStreakLabel=ECA4C5&sideLabels=DDD7E8&dates=DDD7E8&currStreakNum=DDD7E8&sideNums=DDD7E8" width="70%"/>
+
+</div>
+
+---
+
+## Connect
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/srujananadakudhiti">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-ECA4C5?style=for-the-badge&logo=linkedin&logoColor=211D29"/>
+</a>
+
+<a href="https://github.com/nadakudhiti8srujana">
+  <img src="https://img.shields.io/badge/GitHub-Follow-A78BFA?style=for-the-badge&logo=github&logoColor=211D29"/>
+</a>
+
+<br/><br/>
+
+*Building today. Learning always. Creating what comes next.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:211D29,50:51465E,100:ECA4C5&height=100&section=footer" width="100%"/>
 
 </div>
