@@ -2,24 +2,26 @@
 
 \<div align="center">
 
-\<img src="./Cozy%20Moonlit%20Coding%20Nook%20Animation.gif" width="100%" alt="Cozy Moonlit Coding Nook Animation">
+\<img src="[https://raw.githubusercontent.com/nadakudhiti8srujana/nadakudhuti8srujana/main/Cozy%20Moonlit%20Coding%20Nook%20Animation.gif](https://raw.githubusercontent.com/nadakudhiti8srujana/nadakudhuti8srujana/main/Cozy%20Moonlit%20Coding%20Nook%20Animation.gif)" width="100%" alt="Cozy Moonlit Coding Nook Animation">
 
 \<br>
 
-\<h1>S R U J A N A\</h1> \<h2>N A D A K U D H I T I\</h2>
+# Srujana Nadakudhiti
 
-\<p> \<code>building with data\</code> \&nbsp; \<code>thinking in algorithms\</code> \&nbsp; \<code>learning AI\</code> \</p>
+**Aspiring Data Scientist | AI & ML Enthusiast**
+
+\<p> \<code>Building with data\</code> \&nbsp; \<code>Thinking in algorithms\</code> \&nbsp; \<code>Learning AI\</code> \</p>
 
 **Not just writing code. Figuring out what it can become.**
 
 \<a href="[https://www.linkedin.com/in/srujananadakudhiti](https://www.linkedin.com/in/srujananadakudhiti)">LinkedIn\</a> ·
-\<a href="[https://github.com/nadakudhuti8srujana](https://github.com/nadakudhuti8srujana)">GitHub\</a>
+\<a href="[https://github.com/nadakudhiti8srujana](https://github.com/nadakudhiti8srujana)">GitHub\</a>
 
 \</div>
 
 ---
 
-### `01 / A Little About Me`
+### 01 / A Little About Me
 
 Hey, welcome to my corner of GitHub.
 
@@ -41,23 +43,23 @@ Currently in my *learn → experiment → build → break → rebuild* era.
 
 ---
 
-### `02 / The Academic Side`
+### 02 / The Academic Side
 
 **B.Tech · Computer Science & Engineering (AI & ML)**
 
 Anurag Engineering College, Kodad, Telangana
-JNTUH · Expected graduation: 2027
+JNTUH · Expected Graduation: 2027
 
 |                |                                            |
 | -------------- | ------------------------------------------ |
-| Academic score | **8.77 / 10 CGPA**                         |
-| Current stage  | Final year                                 |
+| Academic Score | **8.77 / 10 CGPA**                         |
+| Current Stage  | Final Year                                 |
 | Specialisation | Artificial Intelligence & Machine Learning |
-| Interested in  | Data Science                               |
+| Interested In  | Data Science                               |
 
 ---
 
-### `03 / Things In My Toolbox`
+### 03 / Things In My Toolbox
 
 **Languages & Web**
 
@@ -86,7 +88,7 @@ JNTUH · Expected graduation: 2027
 
 ---
 
-### `04 / Things I've Been Building`
+### 04 / Things I've Been Building
 
 *Ideas are nice. Making them work is better.*
 
@@ -130,18 +132,18 @@ A machine learning project exploring unusual user behaviour, anomaly detection, 
 
 ---
 
-### `05 / Currently Curious About`
+### 05 / Currently Curious About
 
-- Predictive modelling and model evaluation
-- Statistical learning and probability
-- Data exploration and knowledge discovery
+- Predictive Modelling and Model Evaluation
+- Statistical Learning and Probability
+- Data Exploration and Knowledge Discovery
 - Retrieval-Augmented Generation
-- Applied AI and intelligent automation
-- Building useful things with machine learning
+- Applied AI and Intelligent Automation
+- Building Useful Things with Machine Learning
 
 ---
 
-### `06 / Little Wins Along The Way`
+### 06 / Little Wins Along The Way
 
 **NPTEL · Human-Computer Interaction — IIIT Delhi**
 
@@ -153,13 +155,13 @@ A machine learning project exploring unusual user behaviour, anomaly detection, 
 
 ---
 
-### `07 / The GitHub Corner`
+### 07 / The GitHub Corner
 
 \<div align="center">
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=nadakudhuti8srujana&show_icons=true&hide_border=true&bg_color=211D29&title_color=ECA4C5&text_color=DDD7E8&icon_color=A78BFA](https://github-readme-stats.vercel.app/api?username=nadakudhuti8srujana\&show_icons=true\&hide_border=true\&bg_color=211D29\&title_color=ECA4C5\&text_color=DDD7E8\&icon_color=A78BFA)" alt="GitHub statistics">
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=nadakudhiti8srujana&show_icons=true&hide_border=true&bg_color=211D29&title_color=ECA4C5&text_color=DDD7E8&icon_color=A78BFA](https://github-readme-stats.vercel.app/api?username=nadakudhiti8srujana\&show_icons=true\&hide_border=true\&bg_color=211D29\&title_color=ECA4C5\&text_color=DDD7E8\&icon_color=A78BFA)" alt="GitHub Statistics">
 
-\<img width="40%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=nadakudhuti8srujana&layout=compact&hide_border=true&bg_color=211D29&title_color=ECA4C5&text_color=DDD7E8](https://github-readme-stats.vercel.app/api/top-langs/?username=nadakudhuti8srujana\&layout=compact\&hide_border=true\&bg_color=211D29\&title_color=ECA4C5\&text_color=DDD7E8)" alt="Most used languages">
+\<img width="40%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=nadakudhiti8srujana&layout=compact&hide_border=true&bg_color=211D29&title_color=ECA4C5&text_color=DDD7E8](https://github-readme-stats.vercel.app/api/top-langs/?username=nadakudhiti8srujana\&layout=compact\&hide_border=true\&bg_color=211D29\&title_color=ECA4C5\&text_color=DDD7E8)" alt="Most Used Languages">
 
 \</div>
 
@@ -169,6 +171,6 @@ A machine learning project exploring unusual user behaviour, anomaly detection, 
 
 **A curious mind, a quiet workspace, and one more problem to solve.**
 
-`stay curious` · `keep building` · `make it meaningful`
+`Stay Curious` · `Keep Building` · `Make It Meaningful`
 
 \</div>
