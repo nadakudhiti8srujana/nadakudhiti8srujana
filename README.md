@@ -1,28 +1,30 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/nadakudhiti8srujana/nadakudhuti8srujana/main/Cozy%20Moonlit%20Coding%20Nook%20Animation.gif" width="100%" alt="Cozy Moonlit Coding Nook"/>
+  <img
+    src="https://raw.githubusercontent.com/nadakudhiti8srujana/nadakudhuti8srujana/main/Cozy%20Moonlit%20Coding%20Nook%20Animation.gif"
+    alt="Cozy Moonlit Coding Nook"
+    width="500"
+  />
 
-<br/>
+  <h1 align="center">Srujana Nadakudhiti</h1>
 
-# Srujana Nadakudhiti
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1400&color=ECA4C5&center=true&vCenter=true&width=700&lines=Just+here+to+build+cool+things;AI+%26+ML+enthusiast;Turning+curiosity+into+code;Learning%2C+experimenting+%26+creating;Probably+debugging+something+right+now" alt="Animated introduction"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1400&color=ECA4C5&center=true&vCenter=true&width=700&lines=just+here+to+build+cool+things;AI+%26+ML+enthusiast;turning+curiosity+into+code;learning%2C+experimenting+%26+creating;probably+debugging+something+right+now" alt="Animated introduction"/>
+  <p>
+    <img src="https://img.shields.io/badge/Artificial%20Intelligence-211D29?style=flat-square&logo=openai&logoColor=C9B8F0"/>
+    <img src="https://img.shields.io/badge/Machine%20Learning-211D29?style=flat-square&logo=scikitlearn&logoColor=ECA4C5"/>
+    <img src="https://img.shields.io/badge/Data%20Science-211D29?style=flat-square&logo=databricks&logoColor=A78BFA"/>
+  </p>
 
-<p>
-  <img src="https://img.shields.io/badge/Artificial%20Intelligence-211D29?style=flat-square&logo=openai&logoColor=C9B8F0"/>
-  <img src="https://img.shields.io/badge/Machine%20Learning-211D29?style=flat-square&logo=scikitlearn&logoColor=ECA4C5"/>
-  <img src="https://img.shields.io/badge/Data%20Science-211D29?style=flat-square&logo=databricks&logoColor=A78BFA"/>
-</p>
+  *Somewhere between big ideas, Python scripts and figuring things out.*
 
-*Somewhere between big ideas, Python scripts and figuring things out.*
-
-<a href="https://www.linkedin.com/in/srujananadakudhiti">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-ECA4C5?style=flat-square&logo=linkedin&logoColor=211D29"/>
-</a>
-<a href="https://github.com/nadakudhiti8srujana">
-  <img src="https://img.shields.io/badge/GitHub-Follow-A78BFA?style=flat-square&logo=github&logoColor=211D29"/>
-</a>
+  <a href="https://www.linkedin.com/in/srujananadakudhiti">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-ECA4C5?style=flat-square&logo=linkedin&logoColor=211D29"/>
+  </a>
+  <a href="https://github.com/nadakudhiti8srujana">
+    <img src="https://img.shields.io/badge/GitHub-Follow-A78BFA?style=flat-square&logo=github&logoColor=211D29"/>
+  </a>
 
 </div>
 
@@ -30,17 +32,17 @@
 
 ## About Me
 
-Hey, I'm Srujana — an AI & ML student with a curious mind, a growing collection of ideas and a soft spot for building things with code.
+Hey, I'm Srujana Nadakudhiti — an AI & ML student with a curious mind, a growing collection of ideas and a soft spot for building things with code.
 
 I enjoy exploring how intelligent systems work, experimenting with machine learning and turning random ideas into actual projects.
 
 - Currently exploring AI Engineering and Machine Learning.
-- Interested in Data Science, Model Evaluation and Generative AI.
+- Interested in Data Science, Model Evaluation.
 - Usually working with Python, datasets and new ideas.
 - Learning by building, experimenting and sometimes debugging for hours.
 - Always curious about what's possible with technology.
 
-Not an expert at everything, just enjoying the process of figuring it all out.
+ Just enjoying the process of figuring it all out.
 
 ---
 
@@ -100,35 +102,36 @@ Not an expert at everything, just enjoying the process of figuring it all out.
 
 ## Featured Projects
 
+## Things i've been build
+
+A few ideas I've been turning into code.
+
 ### 01. WealthGuard AI — Tax Optimization System
 
-A financial analysis project exploring bank statements, spending patterns and tax-saving insights. Making financial data a little easier to understand.
+Making financial data easier to understand. An AI-powered system that processes bank statements, spots spending patterns and suggests ways to save on taxes.
 
-`Python` `Pandas` `Data Analysis` `AI`
+`Python` `Pandas` `AI APIs` `Data Analysis`
 
 ### 02. E-Commerce AI Agent
 
-An intelligent shopping assistant concept that retrieves product information through APIs and helps users discover relevant products.
+Your little AI shopping assistant. Fetches product details through APIs and helps users discover products with personalized recommendations.
 
-`Python` `REST APIs` `RapidAPI`
+`Python` `RapidAPI` `REST APIs`
 
 ### 03. Multi-Tenant Enterprise AI Chatbot
 
-One chatbot, multiple workspaces. Exploring document understanding, separate tenant workspaces, voice assistance and administrative analytics.
+One chatbot, multiple workspaces. A SaaS platform where users get their own secure workspace to summarize documents, use voice assistance and search information offline. Also includes admin analytics.
 
-`Python` `Flask` `HTML` `CSS` `JavaScript` `SQL`
+`Python` `HTML` `CSS` `JavaScript` `SQL`
 
-### 04. SmartInterior
+### 04. Insider Threat Predictor System
 
-Giving rooms an AI makeover. A personalized interior redesign system using computer vision and image-generation workflows.
+Keeping an eye on unusual activity. A machine learning-based system that monitors user behavior, detects suspicious patterns and generates real-time security alerts.
 
-`React` `Flask` `PyTorch` `Computer Vision`
+`Python` `Tkinter` `Machine Learning`
 
----
 
 ## Problem Solving
-
-Still learning, still improving.
 
 - Practicing Python programming.
 - Strengthening Data Structures and Algorithms.
