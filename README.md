@@ -1,22 +1,25 @@
-&#x20;\<div align="center">
 
-\<img src="Cozy%20Moonlit%20Coding%20Nook%20Animation.gif" width="100%" alt="Cozy Moonlit Coding Nook Animation">
+
+\<div align="center">
+
+\<img src="./Cozy%20Moonlit%20Coding%20Nook%20Animation.gif" width="100%" alt="Cozy Moonlit Coding Nook Animation">
 
 \<br>
 
 \<h1>S R U J A N A\</h1> \<h2>N A D A K U D H I T I\</h2>
 
-\<p>   \<code>building with data\</code> \&nbsp; \<code>thinking in algorithms\</code> \&nbsp; \<code>learning AI\</code> \</p>
+\<p> \<code>building with data\</code> \&nbsp; \<code>thinking in algorithms\</code> \&nbsp; \<code>learning AI\</code> \</p>
 
 **Not just writing code. Figuring out what it can become.**
 
-[LinkedIn](https://www.linkedin.com/in/srujananadakudhiti) · [GitHub](https://github.com/nadakudhuti8srujana)
+\<a href="[https://www.linkedin.com/in/srujananadakudhiti](https://www.linkedin.com/in/srujananadakudhiti)">LinkedIn\</a> ·
+\<a href="[https://github.com/nadakudhuti8srujana](https://github.com/nadakudhuti8srujana)">GitHub\</a>
 
 \</div>
 
 ---
 
-### `01 / a little about me`
+### `01 / A Little About Me`
 
 Hey, welcome to my corner of GitHub.
 
@@ -38,7 +41,7 @@ Currently in my *learn → experiment → build → break → rebuild* era.
 
 ---
 
-### `02 / the academic side`
+### `02 / The Academic Side`
 
 **B.Tech · Computer Science & Engineering (AI & ML)**
 
@@ -54,7 +57,7 @@ JNTUH · Expected graduation: 2027
 
 ---
 
-### `03 / things in my toolbox`
+### `03 / Things In My Toolbox`
 
 **Languages & Web**
 
@@ -70,13 +73,10 @@ JNTUH · Expected graduation: 2027
 
 
 
-
-
 \
 
 
 **Tools & Environment**
-
 
 
 
@@ -86,7 +86,7 @@ JNTUH · Expected graduation: 2027
 
 ---
 
-### `04 / things i've been building`
+### `04 / Things I've Been Building`
 
 *Ideas are nice. Making them work is better.*
 
@@ -130,7 +130,7 @@ A machine learning project exploring unusual user behaviour, anomaly detection, 
 
 ---
 
-### `05 / currently curious about`
+### `05 / Currently Curious About`
 
 - Predictive modelling and model evaluation
 - Statistical learning and probability
@@ -141,7 +141,7 @@ A machine learning project exploring unusual user behaviour, anomaly detection, 
 
 ---
 
-### `06 / little wins along the way`
+### `06 / Little Wins Along The Way`
 
 **NPTEL · Human-Computer Interaction — IIIT Delhi**
 
@@ -153,13 +153,13 @@ A machine learning project exploring unusual user behaviour, anomaly detection, 
 
 ---
 
-### `07 / the github corner`
+### `07 / The GitHub Corner`
 
 \<div align="center">
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=nadakudhuti8srujana&show_icons=true&hide_border=true&bg_color=211D29&title_color=ECA4C5&text_color=DDD7E8&icon_color=A78BFA](https://github-readme-stats.vercel.app/api?username=nadakudhuti8srujana\&show_icons=true\&hide_border=true\&bg_color=211D29\&title_color=ECA4C5\&text_color=DDD7E8\&icon_color=A78BFA)" />
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=nadakudhuti8srujana&show_icons=true&hide_border=true&bg_color=211D29&title_color=ECA4C5&text_color=DDD7E8&icon_color=A78BFA](https://github-readme-stats.vercel.app/api?username=nadakudhuti8srujana\&show_icons=true\&hide_border=true\&bg_color=211D29\&title_color=ECA4C5\&text_color=DDD7E8\&icon_color=A78BFA)" alt="GitHub statistics">
 
-\<img width="40%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=nadakudhuti8srujana&layout=compact&hide_border=true&bg_color=211D29&title_color=ECA4C5&text_color=DDD7E8](https://github-readme-stats.vercel.app/api/top-langs/?username=nadakudhuti8srujana\&layout=compact\&hide_border=true\&bg_color=211D29\&title_color=ECA4C5\&text_color=DDD7E8)" />
+\<img width="40%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=nadakudhuti8srujana&layout=compact&hide_border=true&bg_color=211D29&title_color=ECA4C5&text_color=DDD7E8](https://github-readme-stats.vercel.app/api/top-langs/?username=nadakudhuti8srujana\&layout=compact\&hide_border=true\&bg_color=211D29\&title_color=ECA4C5\&text_color=DDD7E8)" alt="Most used languages">
 
 \</div>
 
