@@ -1,11 +1,13 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/nadakudhiti8srujana/nadakudhiti8srujana/main/Cozy%20Moonlit%20Coding%20Nook%20Animation.gif" width="100%" alt="Cozy Moonlit Coding Nook"/>
+<img src="https://raw.githubusercontent.com/nadakudhiti8srujana/nadakudhuti8srujana/main/Cozy%20Moonlit%20Coding%20Nook%20Animation.gif" width="100%" alt="Cozy Moonlit Coding Nook"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=ECA4C5&center=true&vCenter=true&width=650&lines=Srujana+Nadakudhiti;AI+Engineer;Aspiring+Data+Scientist;Machine+Learning+Enthusiast" alt="Animated Name"/>
+# Srujana Nadakudhiti
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1400&color=ECA4C5&center=true&vCenter=true&width=700&lines=just+here+to+build+cool+things;AI+%26+ML+enthusiast;turning+curiosity+into+code;learning%2C+experimenting+%26+creating;probably+debugging+something+right+now" alt="Animated introduction"/>
 
 <p>
   <img src="https://img.shields.io/badge/Artificial%20Intelligence-211D29?style=flat-square&logo=openai&logoColor=C9B8F0"/>
@@ -13,7 +15,14 @@
   <img src="https://img.shields.io/badge/Data%20Science-211D29?style=flat-square&logo=databricks&logoColor=A78BFA"/>
 </p>
 
-*Curiosity drives the questions. Code builds the answers.*
+*Somewhere between big ideas, Python scripts and figuring things out.*
+
+<a href="https://www.linkedin.com/in/srujananadakudhiti">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-ECA4C5?style=flat-square&logo=linkedin&logoColor=211D29"/>
+</a>
+<a href="https://github.com/nadakudhiti8srujana">
+  <img src="https://img.shields.io/badge/GitHub-Follow-A78BFA?style=flat-square&logo=github&logoColor=211D29"/>
+</a>
 
 </div>
 
@@ -21,14 +30,17 @@
 
 ## About Me
 
-Hello! I'm **Srujana Nadakudhiti**, a Computer Science undergraduate specializing in Artificial Intelligence and Machine Learning.
+Hey, I'm Srujana — an AI & ML student with a curious mind, a growing collection of ideas and a soft spot for building things with code.
 
-I'm interested in building intelligent systems, exploring machine learning research, and transforming data into meaningful solutions.
+I enjoy exploring how intelligent systems work, experimenting with machine learning and turning random ideas into actual projects.
 
 - Currently exploring AI Engineering and Machine Learning.
-- Interested in Data Science, Model Evaluation, and Generative AI.
-- Working on AI-driven projects and practical implementations.
-- Always learning, experimenting, and building.
+- Interested in Data Science, Model Evaluation and Generative AI.
+- Usually working with Python, datasets and new ideas.
+- Learning by building, experimenting and sometimes debugging for hours.
+- Always curious about what's possible with technology.
+
+Not an expert at everything, just enjoying the process of figuring it all out.
 
 ---
 
@@ -39,8 +51,8 @@ I'm interested in building intelligent systems, exploring machine learning resea
 *AI Engineering | Research & Implementation*
 
 - Exploring the Wiola13M model and its implementation workflow.
-- Learning model architecture, research methodology, and evaluation concepts.
-- Exploring tools and workflows involving Ollama, Docker, and Tara.
+- Learning model architecture, research methodology and evaluation concepts.
+- Exploring tools and workflows involving Ollama, Docker and Tara.
 
 ### Data Science Intern — Inspireleap
 
@@ -90,25 +102,25 @@ I'm interested in building intelligent systems, exploring machine learning resea
 
 ### 01. WealthGuard AI — Tax Optimization System
 
-An AI-powered financial analysis concept designed to process bank statements, understand spending patterns, and provide tax-saving insights.
+A financial analysis project exploring bank statements, spending patterns and tax-saving insights. Making financial data a little easier to understand.
 
 `Python` `Pandas` `Data Analysis` `AI`
 
 ### 02. E-Commerce AI Agent
 
-An intelligent shopping assistant concept that retrieves product information through APIs and helps users explore product recommendations.
+An intelligent shopping assistant concept that retrieves product information through APIs and helps users discover relevant products.
 
 `Python` `REST APIs` `RapidAPI`
 
 ### 03. Multi-Tenant Enterprise AI Chatbot
 
-A document-based AI assistant concept with tenant-specific workspaces, document understanding, voice assistance, and administrative analytics.
+One chatbot, multiple workspaces. Exploring document understanding, separate tenant workspaces, voice assistance and administrative analytics.
 
 `Python` `Flask` `HTML` `CSS` `JavaScript` `SQL`
 
 ### 04. SmartInterior
 
-An AI-based interior design system concept for personalized room redesign using computer vision and image-generation workflows.
+Giving rooms an AI makeover. A personalized interior redesign system using computer vision and image-generation workflows.
 
 `React` `Flask` `PyTorch` `Computer Vision`
 
@@ -116,12 +128,15 @@ An AI-based interior design system concept for personalized room redesign using 
 
 ## Problem Solving
 
-I believe problem-solving is the foundation of becoming a better engineer.
+Still learning, still improving.
 
 - Practicing Python programming.
 - Strengthening Data Structures and Algorithms.
+- Exploring SQL and database problems.
 - Improving logical thinking and analytical skills.
-- Exploring SQL and data-related problems.
+- Trying to understand the logic instead of memorizing solutions.
+
+One problem at a time.
 
 ---
 
@@ -152,15 +167,15 @@ Jawaharlal Nehru Technological University Hyderabad
 *Every contribution is another level unlocked.*
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nadakudhiti8srujana/nadakudhiti8srujana/output/galaga-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nadakudhiti8srujana/nadakudhiti8srujana/output/galaga-contribution-graph.svg">
-  <img src="https://raw.githubusercontent.com/nadakudhiti8srujana/nadakudhiti8srujana/output/galaga-contribution-graph.svg" width="100%" alt="Galaga Contribution Arcade"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nadakudhiti8srujana/nadakudhuti8srujana/output/galaga-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nadakudhiti8srujana/nadakudhuti8srujana/output/galaga-contribution-graph.svg">
+  <img src="https://raw.githubusercontent.com/nadakudhiti8srujana/nadakudhuti8srujana/output/galaga-contribution-graph.svg" width="100%" alt="Galaga Contribution Arcade"/>
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nadakudhiti8srujana/nadakudhiti8srujana/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nadakudhiti8srujana/nadakudhiti8srujana/output/pacman-contribution-graph.svg">
-  <img src="https://raw.githubusercontent.com/nadakudhiti8srujana/nadakudhiti8srujana/output/pacman-contribution-graph.svg" width="100%" alt="Pac-Man Contribution Arcade"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nadakudhiti8srujana/nadakudhuti8srujana/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nadakudhiti8srujana/nadakudhuti8srujana/output/pacman-contribution-graph.svg">
+  <img src="https://raw.githubusercontent.com/nadakudhiti8srujana/nadakudhuti8srujana/output/pacman-contribution-graph.svg" width="100%" alt="Pac-Man Contribution Arcade"/>
 </picture>
 
 </div>
@@ -188,16 +203,16 @@ Jawaharlal Nehru Technological University Hyderabad
 <div align="center">
 
 <a href="https://www.linkedin.com/in/srujananadakudhiti">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-ECA4C5?style=for-the-badge&logo=linkedin&logoColor=211D29"/>
+  <img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-ECA4C5?style=for-the-badge&logo=linkedin&logoColor=211D29"/>
 </a>
 
 <a href="https://github.com/nadakudhiti8srujana">
-  <img src="https://img.shields.io/badge/GitHub-Follow-A78BFA?style=for-the-badge&logo=github&logoColor=211D29"/>
+  <img src="https://img.shields.io/badge/GitHub-Come_Explore-A78BFA?style=for-the-badge&logo=github&logoColor=211D29"/>
 </a>
 
 <br/><br/>
 
-*Building today. Learning always. Creating what comes next.*
+*Keep creating. Keep questioning. Have fun with the process.*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:211D29,50:51465E,100:ECA4C5&height=100&section=footer" width="100%"/>
 
