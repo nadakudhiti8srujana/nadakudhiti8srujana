@@ -4,8 +4,8 @@
   <img src="https://raw.githubusercontent.com/nadakudhiti8srujana/nadakudhuti8srujana/main/Cozy%20Moonlit%20Coding%20Nook%20Animation.gif" width="100%" alt="Cozy Moonlit Coding Nook Animation">
 </div>
 
-
-                               # Srujana Nadakudhiti
+ 
+ # Srujana Nadakudhiti
 
 **Aspiring Data Scientist | AI & ML Enthusiast**
 
@@ -32,7 +32,7 @@ I like asking questions such as:
 - Can a model make a complicated problem easier?
 - Can we build something genuinely useful with AI?
 
-Most of my interests live around **Data Science, Machine Learning, and Applied AI**.
+Most of my interests live around **Data Science, Machine Learning**.
 
 Currently in my *learn → experiment → build → break → rebuild* era.
 
