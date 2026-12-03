@@ -1,12 +1,11 @@
 
 
-\<div align="center">
+<div align="center">
+  <img src="https://raw.githubusercontent.com/nadakudhiti8srujana/nadakudhuti8srujana/main/Cozy%20Moonlit%20Coding%20Nook%20Animation.gif" width="100%" alt="Cozy Moonlit Coding Nook Animation">
+</div>
 
-\<img src="[https://raw.githubusercontent.com/nadakudhiti8srujana/nadakudhuti8srujana/main/Cozy%20Moonlit%20Coding%20Nook%20Animation.gif](https://raw.githubusercontent.com/nadakudhiti8srujana/nadakudhuti8srujana/main/Cozy%20Moonlit%20Coding%20Nook%20Animation.gif)" width="100%" alt="Cozy Moonlit Coding Nook Animation">
 
-\<br>
-
-# Srujana Nadakudhiti
+                               # Srujana Nadakudhiti
 
 **Aspiring Data Scientist | AI & ML Enthusiast**
 
