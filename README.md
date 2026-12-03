@@ -17,7 +17,7 @@
 
 I am a final-year Computer Science Engineering student specializing in Artificial Intelligence and Machine Learning, passionate about building practical solutions using Python, Machine Learning, and Data Science.
 
-- Currently strengthening my foundations in Machine Learning and Data Science.
+- Currently strengthening my foundations in  Data Science.
 - Interested in AI-powered applications and intelligent systems.
 - Enjoy working with data, solving problems, and developing real-world projects.
 - Focused on continuous learning, problem-solving, and professional growth.
@@ -74,7 +74,7 @@ An AI-powered financial analysis system that processes bank statements, analyzes
 
 An AI-powered shopping assistant that retrieves product information and provides personalized product recommendations through API integration.
 
-**Technologies:** Python, RapidAPI, REST APIs
+**Technologies:** Python, RapidAPI, REST APIs,RAG
 
 ### 3. Multi-Tenant Enterprise AI Chatbot
 
